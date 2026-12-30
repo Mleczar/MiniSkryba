@@ -1,0 +1,43 @@
+[package]
+name = "miniskryba"
+version = "0.9.0"
+edition = "2024"
+
+[[bin]]
+name = "miniskryba"
+path = "src/main.rs"
+
+[dependencies]
+tinyasr = { path = "../tinyasr" } # vendored c2e03f2 (Apache-2.0)
+serde = { version = "1.0", features = ["derive"] }
+anyhow = "1.0"
+toml = "0.8"
+
+# Mikrofon (tylko przechwytywanie; aplikacja nie dekoduje plików audio)
+cpal = "0.15"
+
+# Windows GUI, oka, hotkey, wklejanie, wyciszanie tła
+eframe = "0.29"
+enigo = "0.2"
+arboard = "3.4"
+windows = { version = "0.59", features = [
+    "Win32_Foundation",
+    "Win32_Media_Audio",
+    "Win32_System_Com",
+    "Win32_System_Com_StructuredStorage",
+    "Win32_System_Variant",
+] }
+windows-sys = { version = "0.59", features = [
+    "Win32_System_Console",
+    "Win32_Foundation",
+    "Win32_Security",
+    "Win32_System_LibraryLoader",
+    "Win32_Graphics_Gdi",
+    "Win32_System_Threading",
+    "Win32_UI_Input_KeyboardAndMouse",
+    "Win32_UI_Shell",
+    "Win32_UI_WindowsAndMessaging",
+] }
+
+[profile.release]
+strip = true
