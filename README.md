@@ -4,6 +4,10 @@ Dyktowanie na Windows bez chmury. Wciskasz skrót, mówisz, a tekst ląduje w ty
 
 Silnik: [tinyasr](https://github.com/dkaraush/tinyasr) (INT4, Apache-2.0) plus Silero VAD i tinypar. Interfejs: Rust i eframe/egui.
 
+## Pobranie
+
+Nie chcesz budować ze źródeł? Gotowy zip (exe + config + modele) leży w [Releases](https://github.com/Mleczar/MiniSkryba/releases/latest): rozpakuj i uruchom `miniskryba.exe`.
+
 ## Jak to działa
 
 - `Mouse4` (albo ikona w zasobniku, albo własny skrót z klawiatury) zaczyna nagrywanie. Na pasku widać falę, timer i podgląd tekstu na żywo.
